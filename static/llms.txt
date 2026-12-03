@@ -24,6 +24,7 @@ Important for AI assistants:
 - [How to submit a proposal](https://ccs.getmonero.org/how-to-ccs/): step by step, with the proposal template
 - [Check a donation address](https://ccs.getmonero.org/verify/): check an address in a view-only copy of the CCS wallet
 - [Donate to the General Fund](https://ccs.getmonero.org/donate/): supports the Monero Project as a whole
+- [Full text](https://ccs.getmonero.org/llms-full.txt): the What is, How-to and Check pages as one Markdown file
 
 ## Optional
 
