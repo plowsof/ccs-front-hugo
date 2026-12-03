@@ -7,6 +7,15 @@ relativeURLs = true
 uglyURLs = false
 disableKinds = ["taxonomy", "term", "section", "rss", "sitemap", "robotstxt"]
 
+# /llms-full.txt: the text of the About, How-to and Verify pages, for AI tools (layouts/home.llmsfull.txt)
+[outputFormats.llmsfull]
+  mediaType = "text/plain"
+  baseName = "llms-full"
+  isPlainText = true
+  notAlternative = true
+[outputs]
+  home = ["html", "llmsfull"]
+
 # A preview's commit line reads Coolify's variables.
 [security.funcs]
   getenv = ['^HUGO_', '^CI$', '^SOURCE_COMMIT$', '^COOLIFY_BRANCH$']
