@@ -35,6 +35,20 @@
 <link rel="apple-touch-icon" href="{{ partial "icons-url.html" "favicon-180" }}">
 {{- /* The feed ccs-front-bash writes */}}
 <link rel="alternate" type="application/rss+xml" title="CCS: funding required and fully funded" href="/feed.xml">
+{{- /* For search engines: what this site is and who runs it.
+   JSON, not JavaScript: a browser never runs it, so the CSP is unchanged. */}}
+{{- if .IsHome }}
+{{- $ld := dict
+  "@context" "https://schema.org"
+  "@type" "WebSite"
+  "name" "Monero Community Crowdfunding System"
+  "alternateName" "Monero CCS"
+  "url" site.BaseURL
+  "description" "Monero is a decentralized, community-driven project. The CCS is a way for the community to fund development and other initiatives that benefit the Monero ecosystem."
+  "publisher" (dict "@type" "Organization" "name" "The Monero Project" "url" "https://www.getmonero.org/")
+}}
+<script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
+{{- end }}
 </head>
 <body class="page-{{ .Params.page | default "other" }}">
 {{- /* First on the page, so a keyboard or screen reader can skip to the content.
