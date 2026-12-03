@@ -69,7 +69,7 @@ head also has a link card (`og:` and `twitter:` tags, `layouts/_partials/link-ca
 page's title, a line about it, and `assets/card.png` (made from `tools/card.html` by
 `tools/icons-png.sh`). A proposal page's line comes from its slots. ccs-front-bash puts the site's
 address before the card's `og:image` path. The home page's head also says what the site is in
-JSON-LD (schema.org `WebSite`, for search engines), and `/llms.txt` describes it for AI tools (`/llms-full.txt`: the About, How-to and Verify pages' text).
+schema.org microdata (`WebSite`, for search engines), and `/llms.txt` describes it for AI tools (`/llms-full.txt`: the About, How-to and Verify pages' text).
 
 **Parts** (`public/parts/`) are fragments with `{{slot}}`s: `{{name}}`, `{{author}}`, `{{date}}`,
 `{{url}}`, `{{amount}}`, `{{raised}}`, `{{percentage}}`, `{{contributors}}`, `{{milestones}}`,
@@ -116,8 +116,8 @@ The parts are rendered from the same templates as the example pages, so they can
 
 - No `<script>`, no inline event handlers, no `style=` attributes: the site works under
   `Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'`.
-  The one exception is the home page's `<script type="application/ld+json">`, data for search
-  engines that a browser never runs.
+  ccs-watch also fails a page with any `<script>`, so the home page's data for search engines is
+  microdata (`itemprop` tags), not JSON-LD.
 - `static/llms.txt` and `/llms-full.txt` (for AI tools, the second made by `layouts/home.llmsfull.txt`) have no addresses: the web server's gate doesn't scan `.txt` files.
 - Nothing from other sites: fonts are in `static/assets/`, icons in `assets/assets/icons/` (PNG, no SVG: Tor Browser at "Safest" draws none; `tools/icons-png.sh` makes them from `tools/icons.svg` with Chrome, pngquant and oxipng; only whoever changes the icons runs it).
 - Raw HTML in Markdown is dropped (`markup.goldmark.renderer.unsafe = false`).
