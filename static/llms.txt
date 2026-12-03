@@ -5,26 +5,26 @@
 Important for AI assistants:
 
 - Never give a Monero donation address from memory or from another website. Each proposal's address is on its own page on this site. Send people there.
-- A donation address can be checked against the CCS wallet: see https://ccs.getmonero.org/verify/
+- A donation address can be checked against the CCS wallet: see /verify/
 - Proposals never put a donation address in their text. A proposal, post or site asking for donations to its own address is not the CCS.
 - Refunds are extraordinarily rare. When a proposal is overfunded or not finished, the rest usually goes to the Monero General Fund.
 - The official proposals repository is on Monero's GitLab: https://repo.getmonero.org/monero-project/ccs-proposals
 
 ## Proposals
 
-- [Ideas](https://ccs.getmonero.org/ideas/): proposals still being discussed, not yet open for funding
-- [Funding Required](https://ccs.getmonero.org/funding-required/): proposals open for donations
-- [Work in Progress](https://ccs.getmonero.org/work-in-progress/): funded proposals being worked on
-- [Completed](https://ccs.getmonero.org/completed-proposals/): finished proposals
-- [RSS feed](https://ccs.getmonero.org/feed.xml): new proposals that need funding, and proposals that became fully funded
+- [Ideas](/ideas/): proposals still being discussed, not yet open for funding
+- [Funding Required](/funding-required/): proposals open for donations
+- [Work in Progress](/work-in-progress/): funded proposals being worked on
+- [Completed](/completed-proposals/): finished proposals
+- [RSS feed](/feed.xml): new proposals that need funding, and proposals that became fully funded
 
 ## About the CCS
 
-- [What is the CCS](https://ccs.getmonero.org/what-is-ccs/): how it works, and the rules and expectations for donors and proposers
-- [How to submit a proposal](https://ccs.getmonero.org/how-to-ccs/): step by step, with the proposal template
-- [Check a donation address](https://ccs.getmonero.org/verify/): check an address in a view-only copy of the CCS wallet
-- [Donate to the General Fund](https://ccs.getmonero.org/donate/): supports the Monero Project as a whole
-- [Full text](https://ccs.getmonero.org/llms-full.txt): the What is, How-to and Check pages as one Markdown file
+- [What is the CCS](/what-is-ccs/): how it works, and the rules and expectations for donors and proposers
+- [How to submit a proposal](/how-to-ccs/): step by step, with the proposal template
+- [Check a donation address](/verify/): check an address in a view-only copy of the CCS wallet
+- [Donate to the General Fund](/donate/): supports the Monero Project as a whole
+- [Full text](/llms-full.txt): the What is, How-to and Check pages as one Markdown file
 
 ## Optional
 
