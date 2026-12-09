@@ -16,7 +16,7 @@ step 3; deploying a new one: [the handover](https://github.com/plowsof/ccs-bash/
 This page is for whoever changes the design: building it, and its contract with ccs-front-bash.
 
 ```
-hugo build --cleanDestinationDir   # Hugo 0.167.0 → public/
+hugo build --cleanDestinationDir   # Hugo 0.170.1 → public/
 ```
 
 Preview with `hugo server`, or any static server on `public/`. The pages show example data

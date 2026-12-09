@@ -5,7 +5,7 @@
 # and served by nginx with the web server's settings.
 FROM stagex/core-busybox@sha256:a094d1b5ad06943713e75849248d7f89546d15a3e74f42ec5b8f02375fd3706d AS busybox
 FROM stagex/core-musl@sha256:94f77e4b1841987a42efce52aac54dbf230c152cb55c62da1967189a2705df89 AS musl
-FROM stagex/user-hugo@sha256:dfd71df268546323bb9f3b5ef356a21a513c339a3c867c9e56bbf593bb7f22fb AS hugo
+FROM stagex/user-hugo@sha256:c403d850aaf9124840cedb269e082fa3cbe04b138afb12eaa8801ef11411ad18 AS hugo
 
 FROM scratch AS build
 COPY --from=busybox / /
@@ -21,7 +21,7 @@ RUN cd /src && HUGO_PARAMS_PREVIEWTAGS=1 HUGO_PARAMS_PREVIEWONION=euofv4oczbu32v
 
 # nginx, as on the real web server, so the theme button works.
 # StageX has no nginx, so this is the official image, pinned by digest.
-FROM nginx:stable-alpine@sha256:47928bf67eb62a1863cb08d9ecb52d3e704304ba614eaee17884204677702951
+FROM nginx:stable-alpine@sha256:8eb04fe3b385090e9aa02961f77398ad09b6bf33ab07f6669a5bb7acce22c0d3
 RUN rm -f /etc/nginx/conf.d/*
 COPY preview/nginx.conf /etc/nginx/conf.d/ccs.conf
 COPY --from=build /site /site
