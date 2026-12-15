@@ -21,7 +21,7 @@ RUN cd /src && HUGO_PARAMS_PREVIEWTAGS=1 HUGO_PARAMS_PREVIEWONION=euofv4oczbu32v
 
 # nginx, as on the real web server, so the theme button works.
 # StageX has no nginx, so this is the official image, pinned by digest.
-FROM nginx:stable-alpine@sha256:8eb04fe3b385090e9aa02961f77398ad09b6bf33ab07f6669a5bb7acce22c0d3
+FROM nginx:stable-alpine@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce
 RUN rm -f /etc/nginx/conf.d/*
 COPY preview/nginx.conf /etc/nginx/conf.d/ccs.conf
 COPY --from=build /site /site
